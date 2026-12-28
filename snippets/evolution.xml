@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest>
+  <remote name="evo" fetch="https://github.com/Evolution-X" sync-c="true" sync-j="4" revision="refs/heads/cnb" />
+  <remote name="evo-backup" fetch="https://github.com/Dmitrij878" sync-c="true" sync-j="4" revision="refs/heads/cnb-q2" />
+  <remote name="evo-devices" fetch="https://github.com/Evolution-X-Devices" sync-c="true" sync-j="4" revision="refs/heads/cnb" />
+  <remote name="evo-devices-bka" fetch="https://github.com/Evolution-X-Devices" sync-c="true" sync-j="4" revision="refs/heads/bka" />
+  <remote name="evo-tensor" fetch="https://git.evolution-x.org/Evolution-X-Tensor" sync-c="true" sync-j="4" revision="refs/heads/cnb" />
+  <remote name="evo-gt" sync-c="true" sync-j="4" fetch="https://gitea.com/Evolution-X" revision="refs/heads/cnb" />
+  <remote name="github-non-los" sync-c="true" sync-j="4" fetch="https://github.com" />
+  <remote name="gitlab" sync-c="true" sync-j="4" fetch="https://gitlab.com" />
+  <project path="art" name="evox-cnb-q2-art" groups="pdk" remote="evo-backup" />
+  <project path="bionic" name="evox-cnb-q2-bionic" groups="pdk" remote="evo-backup" />
+  <project path="bootable/recovery" name="evox-cnb-q2-bootable_recovery" groups="pdk" remote="evo-backup" />
+  <project path="build/make" name="evox-cnb-q2-build_make" groups="pdk,sysui-studio" remote="evo-backup">
+    <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
+    <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
+    <linkfile src="core" dest="build/core" />
+    <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
+    <linkfile src="target" dest="build/target" />
+    <linkfile src="tools" dest="build/tools" />
+  </project>
+  <project path="build/soong" name="evox-cnb-q2-build_soong" groups="pdk,tradefed" remote="evo-backup" />
+  <project path="external/FadingEdgeLayout" name="evox-cnb-q2-external_FadingEdgeLayout" remote="evo-backup" />
+  <project path="external/bouncycastle" name="evox-cnb-q2-external_bouncycastle" remote="evo-backup" />
+  <project path="external/libpng" name="evox-cnb-q2-external_libpng" groups="pdk" remote="evo-backup" />
+  <project path="external/pffft" name="evox-cnb-q2-external_pffft" groups="pdk" remote="evo-backup" />
+  <project path="external/piex" name="evox-cnb-q2-external_piex" groups="pdk" remote="evo-backup" />
+  <project path="external/rust/crates/openssl" name="crdroidandroid/android_external_rust_crates_openssl" groups="pdk" revision="17.0" remote="github-non-los" />
+  <project path="external/steam-audio" name="evox-cnb-q2-external_steam-audio" remote="evo-backup" />
+  <project path="external/zstd" name="evox-cnb-q2-external_zstd" remote="evo-backup" />
+  <project path="frameworks/av" name="evox-cnb-q2-frameworks_av" groups="pdk,sysui-studio" remote="evo-backup" />
+  <project path="frameworks/base" name="evox-cnb-q2-frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="evo-backup" />
+  <project path="frameworks/libs/systemui" name="evox-cnb-q2-frameworks_libs_systemui" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="evo-backup" />
+  <project path="frameworks/native" name="evox-cnb-q2-frameworks_native" groups="pdk" remote="evo-backup" />
+  <project path="frameworks/opt/net/wifi" name="evox-cnb-q2-frameworks_opt_net_wifi" groups="pdk,sysui-studio" remote="evo-backup" />
+  <project path="frameworks/opt/telephony" name="evox-cnb-q2-frameworks_opt_telephony" groups="pdk,sysui-studio" remote="evo-backup" />
+  <project path="hardware/google/pixel" name="evox-cnb-q2-hardware_google_pixel" groups="generic_fs,pixel,pdk-gs-arm,pdk-gs-imgtec,pdk-desktop" remote="evo-backup" />
+  <project path="hardware/interfaces" name="evox-cnb-q2-hardware_interfaces" groups="pdk,sysui-studio" remote="evo-backup" />
+  <project path="hardware/lineage/compat" name="evox-cnb-q2-hardware_lineage_compat" remote="evo-backup" />
+  <project path="hardware/qcom-caf/sm8150/display" name="evox-cnb-q2-hardware_qcom-caf_sm8150_display" groups="qcom" remote="evo-backup" />
+  <project path="hardware/qcom-caf/sm8450-6.6/audio/pal" name="evox-cnb-q2-hardware_qcom-caf_sm8450-6.6_audio_pal" groups="qcom,waipio-6.6-vendor" remote="evo-backup" />
+  <project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" name="evox-cnb-q2-hardware_qcom-caf_sm8450-6.6_audio_primary-hal" groups="qcom,waipio-6.6-vendor" remote="evo-backup" />
+  <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="evox-cnb-q2-hardware_qcom-caf_sm8450-6.6_display_hal" groups="qcom" remote="evo-backup" />
+  <project path="hardware/qcom-caf/thermal" name="evox-cnb-q2-hardware_qcom-caf_thermal" groups="qcom,kaanapali-vendor" remote="evo-backup" />
+  <project path="evolution/manifest" name="evox-cnb-q2-evolution_manifest" remote="evo-backup" />
+  <project path="evolution/OTA" name="evox-cnb-q2-evolution_OTA" remote="evo-backup" />
+  <project path="evolution/OTA-VANILLA" name="evox-cnb-q2-evolution_OTA-VANILLA" remote="evo-backup" />
+  <project path="kernel/configs" name="evox-cnb-q2-kernel_configs" groups="vts,pdk" remote="evo-backup" />
+  <project path="lineage-sdk" name="evox-cnb-q2-lineage-sdk" remote="evo-backup" />
+  <project path="packages/apps/BtHelper" name="TheParasiteProject/packages_apps_BtHelper" revision="main" remote="github-non-los" />
+  <project path="packages/apps/ColumbusService" name="evox-cnb-q2-packages_apps_ColumbusService" remote="evo-backup" />
+  <project path="packages/apps/EvoEgg" name="evox-cnb-q2-packages_apps_EvoEgg" remote="evo-backup" />
+  <project path="packages/apps/Evolver" name="evox-cnb-q2-packages_apps_Evolver" remote="evo-backup" />
+  <project path="packages/apps/FaceUnlock" name="evox-cnb-q2-packages_apps_FaceUnlock" remote="evo-backup" />
+  <project path="packages/apps/GameSpace" name="evox-cnb-q2-packages_apps_GameSpace" remote="evo-backup" />
+  <project path="packages/apps/LMOFreeform" name="crdroidandroid/android_packages_apps_LMOFreeform" revision="17.0" remote="github-non-los" />
+  <project path="packages/apps/LineageParts" name="evox-cnb-q2-packages_apps_LineageParts" remote="evo-backup" />
+  <project path="packages/apps/OmniStyle" name="evox-cnb-q2-packages_apps_OmniStyle" remote="evo-backup" />
+  <project path="packages/apps/Sandbox" name="evox-cnb-q2-packages_apps_Sandbox" remote="evo-backup" />
+  <project path="packages/apps/Settings" name="evox-cnb-q2-packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="evo-backup" />
+  <project path="packages/apps/SetupWizard" name="evox-cnb-q2-packages_apps_SetupWizard" remote="evo-backup" />
+  <project path="packages/apps/Stk" name="evox-cnb-q2-packages_apps_Stk" groups="apps_stk,pdk-fs" remote="evo-backup" />
+  <project path="packages/apps/SystemUIClocks" name="evox-cnb-q2-packages_apps_SystemUIClocks" remote="evo-backup" />
+  <project path="packages/apps/ThemeStore" name="evox-cnb-q2-packages_apps_ThemeStore" remote="evo-backup" />
+  <project path="packages/apps/Updater" name="evox-cnb-q2-packages_apps_Updater" remote="evo-backup" />
+  <project path="packages/apps/WallpaperPicker2" name="evox-cnb-q2-packages_apps_WallpaperPicker2" groups="pdk-fs,sysui-studio" remote="evo-backup" />
+  <project path="packages/modules/Bluetooth" name="evox-cnb-q2-packages_modules_Bluetooth" groups="pdk" remote="evo-backup" />
+  <project path="packages/modules/Connectivity" name="evox-cnb-q2-packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" remote="evo-backup" />
+  <project path="packages/modules/Permission" name="evox-cnb-q2-packages_modules_Permission" groups="pdk-cw-fs,pdk-fs" remote="evo-backup" />
+  <project path="packages/modules/Wifi" name="evox-cnb-q2-packages_modules_Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="evo-backup" />
+  <project path="packages/modules/common" name="evox-cnb-q2-packages_modules_common" groups="pdk-cw-fs,pdk-fs" remote="evo-backup" />
+  <project path="packages/providers/MediaProvider" name="evox-cnb-q2-packages_providers_MediaProvider" groups="pdk-cw-fs,pdk-fs" remote="evo-backup" />
+  <project path="packages/providers/TelephonyProvider" name="evox-cnb-q2-packages_providers_TelephonyProvider" groups="pdk-cw-fs,pdk-fs" remote="evo-backup" />
+  <project path="packages/resources/apps" name="crdroidandroid/android_packages_resources_apps" revision="17.0" remote="github-non-los" />
+  <project path="packages/services/OmniJaws" name="evox-cnb-q2-packages_services_OmniJaws" remote="evo-backup" />
+  <project path="packages/services/Telecomm" name="evox-cnb-q2-packages_services_Telecomm" groups="pdk-cw-fs,pdk-fs" remote="evo-backup" />
+  <project path="packages/services/Telephony" name="evox-cnb-q2-packages_services_Telephony" groups="pdk-cw-fs,pdk-fs" remote="evo-backup" />
+  <project path="device/lineage/sepolicy" name="evox-cnb-q2-device_lineage_sepolicy" remote="evo-backup" />
+  <project path="device/qcom/sepolicy_vndr/sm8850" name="evox-cnb-q2-device_qcom_sepolicy_vndr_sm8850" groups="qcom,kaanapali-vendor" remote="evo-backup" />
+  <project path="system/core" name="evox-cnb-q2-system_core" groups="pdk" remote="evo-backup" />
+  <project path="system/fs/fs_mgr" name="evox-cnb-q2-system_fs_fs_mgr" groups="pdk" remote="evo-backup" />
+  <project path="system/libhwbinder" name="evox-cnb-q2-system_libhwbinder" groups="pdk" remote="evo-backup" />
+  <project path="system/media" name="evox-cnb-q2-system_media" groups="pdk" remote="evo-backup" />
+  <project path="system/memory/libmeminfo" name="evox-cnb-q2-system_memory_libmeminfo" groups="pdk" remote="evo-backup" />
+  <project path="system/netd" name="evox-cnb-q2-system_netd" groups="pdk" remote="evo-backup" />
+  <project path="system/security" name="evox-cnb-q2-system_security" groups="pdk" remote="evo-backup" />
+  <project path="system/sepolicy" name="evox-cnb-q2-system_sepolicy" groups="pdk" remote="evo-backup" />
+  <project path="system/update_engine" name="evox-cnb-q2-system_update_engine" groups="pdk" remote="evo-backup" />
+  <project path="system/vold" name="evox-cnb-q2-system_vold" groups="pdk" remote="evo-backup" />
+  <project path="vendor/extras" name="evox-cnb-q2-vendor_extras" remote="evo-backup" />
+  <project path="vendor/gms" name="evox-cnb-q2-vendor_gms" remote="evo-backup" clone-depth="1" />
+  <project path="vendor/gms-mosey" name="evox-cnb-q2-vendor_gms-mosey" remote="evo-backup" />
+  <project path="vendor/lineage" name="evox-cnb-q2-vendor_lineage" remote="evo-backup" />
+  <project path="vendor/pixel-style" name="evox-cnb-q2-vendor_pixel-style" remote="evo-backup" />
+  <project path="vendor/themes" name="evox-cnb-q2-vendor_themes" remote="evo-backup" />
+  <project path="vendor/unbundled_google/packages/SettingsGoogle" name="evox-cnb-q2-vendor_unbundled_google_packages_SettingsGoogle" remote="evo-backup" />
+  <project path="vendor/unbundled_google/packages/SystemUIGoogle" name="evox-cnb-q2-vendor_unbundled_google_packages_SystemUIGoogle" remote="evo-backup" />
+</manifest>
