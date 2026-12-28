@@ -1,28 +1,20 @@
-![Evolution X](https://github.com/Evolution-X/.github/raw/refs/heads/main/profile/Banner.svg)
+# Evolution X v12.6 (cnb-q2 / Android 17 QPR2) — Source Archive
 
-# Initialize local repository
-```
-repo init -u https://github.com/Evolution-X/manifest -b cnb --git-lfs
+Preserved snapshot of Evolution X `cnb-q2` (v12.6) sources prior to the Dec 28, 2026 repository cleanup.
+
+## Initialize local repository
+```bash
+repo init -u https://$\{GH_HOST\}/$\{GH_USER\}/$\{MANIFEST_REPO\}.git -b cnb-q2 --git-lfs
 ```
 
-# Sync up
-```
+## Sync up
+```bash
 repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
 ```
 
-# Build
-
-- Set up the build environment
+## Build
 ```bash
 . build/envsetup.sh
-```
-
-- Lunch a target
-```bash
 lunch lineage_codename-cp2a-user
-```
-
-- To start compiling
-```bash
 m evolution
 ```
